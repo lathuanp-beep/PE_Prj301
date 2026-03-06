@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Create</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Create new account</h1>
+        <form action="MainController" method="POST">
+            Username* <input type="text" name="txtUserName" value="" />(e.g from 6 to 20 character)<br/>
+            Password* <input type="password" name="txtPassword" value="" />(e.g from 6 to 30 character)<br/>
+            Confirm* <input type="password" name="txtConfirm" value="" /><br/>
+            Full name* <input type="text" name="txtFullName" value="" />(e.g from 2 to 50 character)<br/>
+            <input type="submit" value="Create New Account" name="action" />
+            <input type="reset" value="Reset" />
+        </form>
+    </body>
+</html>
